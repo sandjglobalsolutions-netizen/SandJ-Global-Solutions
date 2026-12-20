@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 420" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="30" y1="20" x2="620" y2="420" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#153F78"/>
+      <stop offset="1" stop-color="#07152D"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0" cy="0" r="1" gradientTransform="matrix(0 230 -275 0 380 158)" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#35B8F1" stop-opacity=".42"/>
+      <stop offset="1" stop-color="#35B8F1" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M32 0H0V32" stroke="#7BCFFF" stroke-opacity=".1"/>
+    </pattern>
+  </defs>
+  <path fill="url(#bg)" d="M0 0h640v420H0z"/>
+  <path fill="url(#glow)" d="M0 0h640v420H0z"/>
+  <path fill="url(#grid)" d="M0 0h640v420H0z"/>
+  <g stroke="#7AD9FF" stroke-opacity=".55">
+    <circle cx="375" cy="160" r="125"/>
+    <ellipse cx="375" cy="160" rx="54" ry="125"/>
+    <ellipse cx="375" cy="160" rx="112" ry="46"/>
+    <path d="M251 160h248M375 35v250"/>
+  </g>
+  <g fill="#0B2146" stroke="#A5E8FF" stroke-width="3">
+    <circle cx="299" cy="113" r="10"/><circle cx="445" cy="103" r="10"/>
+    <circle cx="461" cy="214" r="10"/><circle cx="331" cy="256" r="10"/>
+    <circle cx="272" cy="204" r="10"/>
+  </g>
+  <g stroke="#50D4FF" stroke-width="3">
+    <path d="m299 113 69 44 77-54m-77 54 93 57m-93-57-37 99m37-99-96 47"/>
+  </g>
+</svg>
