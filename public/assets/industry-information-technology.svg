@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 420" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="30" y1="20" x2="610" y2="410" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#153D78"/>
+      <stop offset="1" stop-color="#07152D"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0" cy="0" r="1" gradientTransform="matrix(0 240 -280 0 380 155)" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#36B7FF" stop-opacity=".48"/>
+      <stop offset="1" stop-color="#36B7FF" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M32 0H0V32" stroke="#7BCFFF" stroke-opacity=".12"/>
+    </pattern>
+  </defs>
+  <path fill="url(#bg)" d="M0 0h640v420H0z"/>
+  <path fill="url(#glow)" d="M0 0h640v420H0z"/>
+  <path fill="url(#grid)" d="M0 0h640v420H0z"/>
+  <g stroke="#62D4FF" stroke-opacity=".65">
+    <circle cx="360" cy="166" r="126"/>
+    <circle cx="360" cy="166" r="99" stroke-dasharray="3 9"/>
+    <circle cx="360" cy="166" r="73" stroke-opacity=".4"/>
+    <path d="M360 33v37m0 192v37M227 166h38m190 0h38M266 72l27 27m134 134 27 27m0-188-27 27M293 233l-27 27"/>
+    <path d="M244 105h38m-38 0v-24m242 135h-40m40 0v24M308 297h36m-36 0v25"/>
+  </g>
+  <g fill="#07152D" stroke="#A2E8FF" stroke-width="3">
+    <rect x="295" y="101" width="130" height="130" rx="19"/>
+    <path d="M295 132h-17m17 34h-17m17 34h-17m164-68h-17m17 34h-17m17 34h-17M326 101V84m34 17V84m34 17V84m-68 164v-17m34 17v-17m34 17v-17" stroke-linecap="round"/>
+  </g>
+  <path d="m337 143-20 22 20 22m46-44 20 22-20 22m-12-52-23 60" stroke="#48D6FF" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
