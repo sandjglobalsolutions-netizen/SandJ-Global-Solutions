@@ -2293,3 +2293,9 @@ textarea.form-control {
     gap: 36px;
   }
 }
+.required-star {
+  color: #ff0000;
+  font-weight: 700;
+  font-size: 13px;
+  margin-left: 2px;
+}

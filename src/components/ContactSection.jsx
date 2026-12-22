@@ -229,8 +229,8 @@ export default function ContactSection() {
 
             <div className="form-group">
               <label htmlFor="fullName">
-                Full Name *
-              </label>
+  Full Name <span className="required-star">*</span>
+</label>
 
               <input
                 type="text"
@@ -250,8 +250,8 @@ export default function ContactSection() {
 
             <div className="form-group">
               <label htmlFor="email">
-                Email Address *
-              </label>
+  Email Address <span className="required-star">*</span>
+</label>
 
               <input
                 type="email"
@@ -275,8 +275,8 @@ export default function ContactSection() {
 
             <div className="form-group">
               <label htmlFor="company">
-                Company Name *
-              </label>
+  Company Name <span className="required-star">*</span>
+</label>
 
               <input
                 type="text"
@@ -296,8 +296,8 @@ export default function ContactSection() {
 
             <div className="form-group">
               <label htmlFor="service">
-                Service Required *
-              </label>
+  Service Required <span className="required-star">*</span>
+</label>
 
               <select
                 id="service"
@@ -346,8 +346,8 @@ export default function ContactSection() {
 
           <div className="form-group">
             <label htmlFor="message">
-              Message *
-            </label>
+  Message <span className="required-star">*</span>
+</label>
 
             <textarea
               id="message"
