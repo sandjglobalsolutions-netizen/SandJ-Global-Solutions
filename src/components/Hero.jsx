@@ -1,3 +1,4 @@
+
 import React, { useEffect, useRef } from 'react';
 
 export default function Hero() {
@@ -23,6 +24,7 @@ export default function Hero() {
 
       const count = Math.min(72, Math.max(28, Math.floor(width / 22)));
       dots = [];
+
       for (let i = 0; i < count; i += 1) {
         const biasRight = Math.random() > 0.25;
         dots.push({
@@ -38,10 +40,12 @@ export default function Hero() {
 
     function drawHeroParticles() {
       ctx.clearRect(0, 0, width, height);
+
       for (let i = 0; i < dots.length; i += 1) {
         const a = dots[i];
         a.x += a.vx;
         a.y += a.vy;
+
         if (a.x < 0 || a.x > width) a.vx *= -1;
         if (a.y < 0 || a.y > height) a.vy *= -1;
 
@@ -50,12 +54,14 @@ export default function Hero() {
           const dx = a.x - b.x;
           const dy = a.y - b.y;
           const dist = Math.hypot(dx, dy);
+
           if (dist < 130) {
             const alpha = (1 - dist / 130) * 0.19;
             ctx.strokeStyle =
               a.cyan || b.cyan
                 ? `rgba(17, 197, 232, ${alpha})`
                 : `rgba(255, 255, 255, ${alpha * 0.85})`;
+
             ctx.lineWidth = 0.8;
             ctx.beginPath();
             ctx.moveTo(a.x, a.y);
@@ -66,9 +72,12 @@ export default function Hero() {
 
         ctx.beginPath();
         ctx.arc(a.x, a.y, a.r, 0, Math.PI * 2);
-        ctx.fillStyle = a.cyan ? 'rgba(17, 197, 232, 0.65)' : 'rgba(255, 255, 255, 0.45)';
+        ctx.fillStyle = a.cyan
+          ? 'rgba(17, 197, 232, 0.65)'
+          : 'rgba(255, 255, 255, 0.45)';
         ctx.fill();
       }
+
       animId = requestAnimationFrame(drawHeroParticles);
     }
 
@@ -97,22 +106,31 @@ export default function Hero() {
       >
         <source src="assets/Video_01.mp4" type="video/mp4" />
       </video>
+
       <div className="hero-glow" />
       <canvas id="heroCanvas" ref={heroCanvasRef} aria-hidden="true" />
 
       <div className="container hero-content">
         <div className="hero-copy">
-          <div className="eyebrow dark no-diamond">Beyond Horizons</div>
+
+          <div className="eyebrow dark no-diamond">
+            SandJ Global Solutions | Beyond Horizons
+          </div>
+
           <h1 className="hero-title">
-            Empowering organisations, through people{' '}
+            Connecting People, Businesses{' '}
             <span className="accent">
-              &amp; <b>technology</b>.
+              &amp; <b>Opportunities.</b>
             </span>
           </h1>
+
           <p className="hero-desc">
-            We connect businesses with exceptional talent, innovative technology, and strategic
-            solutions to create opportunities beyond boundaries.
+            SandJ Global Solutions delivers recruitment, staffing,
+            talent acquisition, technology and business solutions.
+            We help organisations connect with the right people,
+            resources and opportunities to achieve sustainable growth.
           </p>
+
           <div className="hero-ctas">
             <a href="#services" className="btn btn-cyan">
               Explore Our Services
@@ -128,6 +146,7 @@ export default function Hero() {
                 <path d="M7 7h10v10" />
               </svg>
             </a>
+
             <a href="#purpose" className="btn btn-outline-light">
               Discover Our Vision
               <svg
@@ -143,6 +162,7 @@ export default function Hero() {
               </svg>
             </a>
           </div>
+
         </div>
       </div>
     </section>
