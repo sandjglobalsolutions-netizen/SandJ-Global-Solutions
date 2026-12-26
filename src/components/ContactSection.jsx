@@ -163,7 +163,7 @@ export default function ContactSection() {
                   Business Email
                 </div>
                 <div className="info-value">
-                  sandjglobalsolutions@gmail.com
+                  info@sandjglobalsolutions.in
                 </div>
               </div>
             </div>
